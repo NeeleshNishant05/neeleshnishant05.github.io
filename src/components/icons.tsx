@@ -1,4 +1,4 @@
-import { siAndroid, siDocker, siExpress, siKotlin, siLanggraph, siMongodb, siNginx, siNodedotjs, siPython, siReact, siRedis, siTypescript } from 'simple-icons'
+import { siAndroid, siDocker, siExpress, siGithub, siKotlin, siLanggraph, siMongodb, siNginx, siNodedotjs, siPython, siReact, siRedis, siTypescript } from 'simple-icons'
 
 export const stack = [
   ['React and React Native', siReact.path], ['TypeScript', siTypescript.path], ['Node.js', siNodedotjs.path], ['Express', siExpress.path],
@@ -13,6 +13,7 @@ export const Logo = ({ path, className = 'size-7' }: { path: string; className?:
 const line = { fill: 'none', stroke: 'currentColor', strokeWidth: 1.8, strokeLinecap: 'round', strokeLinejoin: 'round' } as const
 const Line = ({ d }: { d: string }) => <svg viewBox="0 0 24 24" className="size-5 shrink-0" aria-hidden="true" {...line}><path d={d} /></svg>
 
+export const GitHub = () => <Logo path={siGithub.path} className="size-5 shrink-0" />
 export const Mail = () => <Line d="M3 6h18v12H3zM3 7l9 7 9-7" />
 export const Download = () => <Line d="M12 4v11m-4-4 4 4 4-4M5 20h14" />
 export const Out = () => <Line d="M8 16 17 7M9 7h8v8" />

@@ -1,7 +1,7 @@
 import type { ReactNode } from 'react'
 import { Architecture } from './components/Architecture'
 import { Banner } from './components/Banner'
-import { Download, LinkedIn, Logo, Mail, Out, Plus, Theme, stack } from './components/icons'
+import { Download, GitHub, LinkedIn, Logo, Mail, Out, Plus, Theme, stack } from './components/icons'
 import { TutorGraph } from './components/TutorGraph'
 import { architecture, caseStudy, education, howIWork, job, person, picolinguaUrl, problems, projects, proof, sections, settings, skills, type SectionId } from './content'
 
@@ -226,6 +226,7 @@ export function App() {
             <div className="mt-5 flex flex-wrap gap-2">
               <a href={mailto} className={`${primary} break-all`}><Mail /> {person.email}</a>
               <a href={person.linkedin} className={secondary}><LinkedIn /> LinkedIn</a>
+              <a href={person.github} className={secondary}><GitHub /> GitHub</a>
               <a href={settings.resumeUrl} download className={secondary}><Download /> Resume</a>
             </div>
           </Section>

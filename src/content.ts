@@ -16,7 +16,8 @@ export const person = {
   city: 'Chennai',
   country: 'India',
   email: 'neeleshnishant05@gmail.com',
-  linkedin: 'https://www.linkedin.com/in/neelesh-nishant-777460234',
+  linkedin: 'https://www.linkedin.com/in/neelesh-nishant-7774b0234',
+  github: 'https://github.com/NeeleshNishant05',
   lead: 'I build AI products end to end:',
   leadRest: 'the agent, the API, the mobile app, and the server it runs on.',
 }

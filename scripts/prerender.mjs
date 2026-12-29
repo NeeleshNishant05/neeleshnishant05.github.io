@@ -14,7 +14,7 @@ const jsonLd = {
   email: `mailto:${person.email}`,
   address: { '@type': 'PostalAddress', addressLocality: person.city, addressCountry: 'IN' },
   alumniOf: 'Periyar Maniammai Institute of Science and Technology',
-  sameAs: [person.linkedin],
+  sameAs: [person.linkedin, person.github],
 }
 const head = `<title>${esc(seo.title)}</title>
     <meta name="description" content="${esc(seo.description)}" />
